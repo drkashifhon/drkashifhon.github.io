@@ -59,6 +59,8 @@ In October 2026, I also joined a PNRR-funded research activity at DIMES as a Pos
 
 - **Post-Lauream Research Scholarship - University of Calabria, 2026:** Awarded a research scholarship at DIMES for the development and evaluation of AI models for automatic tumor-lesion identification from biomedical images, within the PNRR project *Advancing Lung Cancer Screening: Artificial Intelligence, Multimodal Imaging and Cutting-Edge Technologies for Early Detection and Characterization*.
 
+- **Best Poster Award:** 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics (ACM-BCB 2026).
+
 - **PNRR FAIR Doctoral Research Funding:** Doctoral research supported under the *Future Artificial Intelligence Research (FAIR)* programme, funded by NextGenerationEU.
 
 - **International Research Mobility:** Six-month doctoral research stay at KU Leuven, Belgium, focused on wearable sensing and eating-event detection.
